@@ -2,7 +2,7 @@
 
 **Direct Farm-to-Institutional Bulk Buying Platform for Maharashtra**
 *"Connecting Farmers Directly with Bulk Buyers"*
-
+  
 Team FEMORA · Government College of Engineering, Chhatrapati Sambhajinagar
 
 KisanConnect connects Maharashtra farmers directly with hotels, restaurants, messes, canteens, hostels, hospital kitchens, wedding caterers and food-service contractors. It is a B2B bulk-procurement platform, not a consumer grocery app. Its main idea is **Ready Stock + Upcoming Harvest + Pre-Harvest Buyer Discovery**: buyers can find and book produce while it is still in the field.
